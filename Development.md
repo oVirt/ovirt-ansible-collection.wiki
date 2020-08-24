@@ -22,7 +22,7 @@
     "emeraldwalk.runonsave": {
         "commands": [
             {
-                "cmd": "echo ${workspaceFolder} | awk -F'/' '{$NF == ovirt-ansible-collection}' &&  rm -rf ~/.ansible/collections/ansible_collections/ovirt/ovirt/ &&  sh ${workspaceFolder}/build.sh build ovirt ~/.ansible/collections/ansible_collections/ovirt/ovirt"
+                "cmd": "[ $(basename $workspaceFolder) = ovirt-ansible-collection ] &&  rm -rf ~/.ansible/collections/ansible_collections/ovirt/ovirt/ && sh ${workspaceFolder}/build.sh build ovirt ~/.ansible/collections/ansible_collections/ovirt/ovirt"
             }
         ]
     },
