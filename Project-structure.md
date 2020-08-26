@@ -40,7 +40,7 @@
   - Rename `@NAMESPACE@` and `@NAME@` to the correct name
   - Create spec file from spec.in
   - Create tarball for the build
-  - Install the rpm
+- Contains the install script for RPM
 
 ### galaxy.yml
 - Contains necessary information for galaxy and automation hub
