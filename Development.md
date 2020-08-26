@@ -4,6 +4,12 @@
 # Development
 
 ## Release
+- Update changelog by running `antsibull-changelog release`
+- Create release PR and merge ([example](https://github.com/oVirt/ovirt-ansible-collection/pull/83))
+- Create GitHub release with all resources from PR CI ([example](https://github.com/oVirt/ovirt-ansible-collection/releases/tag/1.1.1))
+- Create post release patch ([example](https://github.com/oVirt/ovirt-ansible-collection/commit/919c468e0a74d74c9f789d08884424902bc23564))
+- Upload ovirt-ovirt-X.Y.Z.tar.gz from PR to the galaxy
+- Upload **TODO** to automation hub
 
 ## Testing
 
