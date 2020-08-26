@@ -1,4 +1,3 @@
-# Project structure 
 ## Folders
 ### automation
 - Scripts that CI will run to test the collection and do builds of RPM and tars.
