@@ -1,5 +1,3 @@
-# Development
-
 ## Release
 - Update changelog by running `antsibull-changelog release`
 - Create release PR and merge ([example](https://github.com/oVirt/ovirt-ansible-collection/pull/83))
