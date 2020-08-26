@@ -1,6 +1,3 @@
-# Menu
-[Home](https://github.com/oVirt/ovirt-ansible-collection/wiki)
-
 # Development
 
 ## Release
