@@ -11,7 +11,7 @@
 - Rename the role to have all lowercase letters and use _ instead of - in the name. 
 - Remove all unnecessary files from the role, anything from the old projects like CI scripts... 
 - The role must go through all CI tests
-- Use FQCN modules for outside modules like `ansible.builtin.debug`
+- Use FQCN modules for outside modules like `ansible.builtin.debug` ([ansible.builtin](https://docs.ansible.com/ansible/devel/collections/ansible/builtin/))
 - Add to all examples
 ```yaml
   roles:
