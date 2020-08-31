@@ -7,7 +7,7 @@
 - Upload **TODO** to automation hub
 
 ## Migrating and adding roles
-- Add your role to ovirt-ansible-collection/**role_name** [Example](https://github.com/oVirt/ovirt-ansible-collection/pull/69)
+- Add your role to ovirt-ansible-collection/roles/**role_name** [Example](https://github.com/oVirt/ovirt-ansible-collection/pull/69)
 - Rename the role to have all lowercase letters and use _ instead of - in the name. 
 - Remove all unnecessary files from the role, anything from the old projects like CI scripts... 
 - The role must go through all CI tests
