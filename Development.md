@@ -12,6 +12,7 @@
 - Remove all unnecessary files from the role, anything from the old projects like CI scripts... 
 - The role must go through all CI tests
 - Add changelog fragment
+- Remove `filter_plugins` and move the filter to the collection filter `plugins/filter/ovirtvmip.py`
 - Use FQCN modules for outside modules like `ansible.builtin.debug` ([ansible.builtin](https://docs.ansible.com/ansible/devel/collections/ansible/builtin/)) or add `ansible.builtin` collection ([Example](https://github.com/oVirt/ovirt-ansible-collection/pull/69/commits/0b9b35d34254f3888af587fa655b5869de3a0cc5))
 - Add to all examples
 ```yaml
