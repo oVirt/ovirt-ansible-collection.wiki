@@ -24,7 +24,7 @@
 
 ## Testing
 
-- Every time when testing the module/role run `./build.sh build ovirt ~/.ansible/collections/ansible_collections/ovirt/ovirt`
+- Every time when testing the module/role run `./build.sh build ovirt ~/.ansible/collections/`
 - When testing use
 ```yaml
   collections: 
@@ -39,7 +39,7 @@
     "emeraldwalk.runonsave": {
         "commands": [
             {
-                "cmd": "[ $(basename $workspaceFolder) = ovirt-ansible-collection ] &&  rm -rf ~/.ansible/collections/ansible_collections/ovirt/ovirt/ && sh ${workspaceFolder}/build.sh build ovirt ~/.ansible/collections/ansible_collections/ovirt/ovirt"
+                "cmd": "[ $(basename $workspaceFolder) = ovirt-ansible-collection ] &&  rm -rf ~/.ansible/collections/ansible_collections/ovirt/ovirt/ && sh ${workspaceFolder}/build.sh build ovirt ~/.ansible/collections/"
             }
         ]
     },
