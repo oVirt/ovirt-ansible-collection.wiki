@@ -6,7 +6,7 @@
 - Copy updated chnagelogs
   - `cp ~/.ansible/collections/ovirt/ovirt/CHANGELOG.rst CHANGELOG.rst` 
   - `cp ~/.ansible/collections/ovirt/ovirt/changelogs/changelog.yaml changelogs/changelog.yaml`
-- In `build.sh` change `MILESTONE` to "" and `RPM_RELEASE` to "1"
+- In `build.sh` change `MILESTONE` to `""` and `RPM_RELEASE` to `"1"`
 - Add changelog to `ovirt-ansible-collection.spec.in`
 ## GitHub
 - Create release PR and merge it ([example](https://github.com/oVirt/ovirt-ansible-collection/pull/513))
