@@ -1,6 +1,6 @@
 # Release
 - Build your project `./build.sh build ovirt ~/.ansible/collections`
-- Change your directory `cd ~/.ansible/collections/ovirt/ovirt`
+- Change your directory `cd ~/.ansible/collections/ansible_collections/ovirt/ovirt`
 - Update changelog by running `antsibull-changelog release`
 - Change your directory back to the git project `cd -`
 - Copy updated chnagelogs
